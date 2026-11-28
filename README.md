@@ -4,7 +4,6 @@ I make **OmBot AI** — short animations that explain AI, one idea at a time. No
 
 - ▶️ YouTube: [@OmBotAI](https://www.youtube.com/@OmBotAI)
 - 📸 Instagram & Threads: [@ombot.ai](https://www.instagram.com/ombot.ai)
-- 🤖 Main project: [ombot-ai](https://github.com/lor-dot-afk/ombot-ai) — prompt library + animation pipeline + channel website
 
 **Currently:** building the "Meet AI" animation series (6 videos done) and growing on YouTube and Facebook.
 
